@@ -1,0 +1,6 @@
+# local Chrome profile
+.browser-profile/
+
+# CSV output
+out/
+out_test/
